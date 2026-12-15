@@ -2,7 +2,7 @@
 
 An interactive, browser-based Spatial Decision Support System (SDSS) and metapopulation epidemiology workbench modeling climate-forced infectious disease transmission, gravity-driven human mobility, and multi-intervention public health policy outcomes across interconnected districts.
 
-**[Launch Live Spatial SDSS](https://KaranveerSinghB.github.io/epispatial-sdss/)** *(Enable GitHub Pages on your `main` branch to activate this link)*
+**[Launch Live Spatial SDSS](https://KaranveerSinghB.github.io/epispatial-sdss/)**
 
 ---
 
